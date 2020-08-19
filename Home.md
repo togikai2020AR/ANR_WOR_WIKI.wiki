@@ -14,7 +14,8 @@ https://tortoisegit.org/<br>
 ## Github
 ローカルへクローンの仕方<br>
 https://docs.github.com/ja/github/creating-cloning-and-archiving-repositories/cloning-a-repository<br>
-こちらの「コマンドラインを使用してリポジトリをクローンする」を実施すればローカルにcloneフォルダを作成でき、Unityで開けるようになります！！
+こちらの「コマンドラインを使用してリポジトリをクローンする」を実施すればローカルにcloneフォルダを作成でき、Unityで開けるようになります！！<br>
+※git bashはcloneを作成したいディレクトリで右クリックすると一覧に表示されます。
 
 # 2. AR開発環境
 ## Unity
