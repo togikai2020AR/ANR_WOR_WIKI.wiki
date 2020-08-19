@@ -6,8 +6,17 @@ privateにしたい情報は載せないでください。
 # 1. バージョン管理
 ## Git
 ## Github
+
 # 2. AR開発環境
 ## Unity
 ## VisualStudio
+## Hololens2
+## Android
+## CloudService
+### Photon
+### Vuforia
+### Microsoft Azure
+### Nifcloud
+
 # 3. programing
 ## C#
