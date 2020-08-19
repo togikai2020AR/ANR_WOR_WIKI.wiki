@@ -1,32 +1,53 @@
 # 最初に
-共通のノウハウ、有用なHP情報など知見蓄積の場所として使ってください。
-無料アカウントのため、public設定となっています。
-privateにしたい情報は載せないでください。
+共通のノウハウ、有用なHP情報など知見蓄積の場所として使ってください。<br>
+無料アカウントのため、public設定となっています。<br>
+private/機密情報などは載せないでください。
 
 # 1. バージョン管理
 ## Git
-Git for windowsをインストール
-https://gitforwindows.org/
-TortoiseGitをインストール
-https://tortoisegit.org/
-インストール後再起動すれば使えます。
-
-
+Git for windowsをインストール<br>
+https://gitforwindows.org/<br>
+TortoiseGitをインストール<br>
+https://tortoisegit.org/<br>
+インストール後再起動すれば使えます。<br>
 
 ## Github
-ローカルへクローンの仕方
-https://docs.github.com/ja/github/creating-cloning-and-archiving-repositories/cloning-a-repository
+ローカルへクローンの仕方<br>
+https://docs.github.com/ja/github/creating-cloning-and-archiving-repositories/cloning-a-repository<br>
+こちらの「コマンドラインを使用してリポジトリをクローンする」を実施すればローカルにcloneフォルダを作成でき、Unityで開けるようになります！！
 
 # 2. AR開発環境
 ## Unity
+Unity Hubをダウンロード<br>
+https://unity3d.com/jp/get-unity/download<br>
+バージョン：2019.2.21f1<br>
+
+Unity 基礎<br>
+https://www.udemy.com/course/unity-chan-tutorial-01/
+
 ## VisualStudio
+バージョン：2019
+Microsoft Windows SDK：10.0.18362.1（新しいバージョンだとPhotonが動きません）
+
 ## Hololens2
+Unity×Hololens2 tutorial<br>
+https://docs.microsoft.com/ja-jp/windows/mixed-reality/mr-learning-base-01<br>
+
 ## Android
+
 ## CloudService
+
 ### Photon
+https://www.photonengine.com/ja/photon<br>
+
+Unity×Photon（マルチプレイ）<br>
+https://doc.photonengine.com/en-us/pun/v2/demos-and-tutorials/pun-basics-tutorial/intro
+
 ### Vuforia
 ### Microsoft Azure
 ### Nifcloud
 
 # 3. programing
 ## C#
+C#基本<br>
+https://csharp.sevendays-study.com/
