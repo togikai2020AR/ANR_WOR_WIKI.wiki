@@ -26,7 +26,9 @@ Unity 基礎<br>
 https://www.udemy.com/course/unity-chan-tutorial-01/
 
 ## VisualStudio
-バージョン：2019
+https://visualstudio.microsoft.com/ja/downloads/<br>
+バージョン：2019<br>
+モジュール使用：Azureの開発、C++によるデスクトップ開発、ユニバーサルWindowsプラットフォーム開発、Unityによるゲーム開発<br>
 Microsoft Windows SDK：10.0.18362.1（新しいバージョンだとPhotonが動きません）
 
 ## Hololens2
