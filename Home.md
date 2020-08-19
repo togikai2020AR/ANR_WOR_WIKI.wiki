@@ -5,9 +5,9 @@ private/機密情報などは載せないでください。
 
 # 1. バージョン管理
 ## Git
-Git for windowsをインストール<br>
+Git for windowsをインストール・・・gitそのもの<br>
 https://gitforwindows.org/<br>
-TortoiseGitをインストール<br>
+TortoiseGitをインストール・・・GUIソフト<br>
 https://tortoisegit.org/<br>
 インストール後再起動すれば使えます。<br>
 
