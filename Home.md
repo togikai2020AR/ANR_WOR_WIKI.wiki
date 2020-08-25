@@ -11,6 +11,19 @@ TortoiseGitをインストール・・・GUIソフト<br>
 https://tortoisegit.org/<br>
 インストール後再起動すれば使えます。<br>
 
+### とりあえず始めるための基本コマンド、用語
+
+
+
+### 参考HP
+git,githubの用語一覧が有用<br>
+https://employment.en-japan.com/engineerhub/entry/2017/01/31/110000<br>
+
+gitの基本を書き下して記載されており理解しやすい<br>
+https://backlog.com/ja/git-tutorial/<br>
+
+
+
 ## Github
 ローカルへクローンの仕方<br>
 https://docs.github.com/ja/github/creating-cloning-and-archiving-repositories/cloning-a-repository<br>
