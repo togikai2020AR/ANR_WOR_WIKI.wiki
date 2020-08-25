@@ -50,6 +50,9 @@ Microsoft Windows SDK：10.0.18362.1（新しいバージョンだとPhotonが�
 Unity×Hololens2 tutorial<br>
 https://docs.microsoft.com/ja-jp/windows/mixed-reality/mr-learning-base-01<br>
 
+Unity -> VisualStudio -> Holonens<br>
+Build & deploy 手順<br>
+
 ## Android
 
 ## CloudService
@@ -61,6 +64,17 @@ Unity×Photon（マルチプレイ）<br>
 https://doc.photonengine.com/en-us/pun/v2/demos-and-tutorials/pun-basics-tutorial/intro
 
 ### Vuforia
+developer portal<br>
+https://developer.vuforia.com/<br>
+
+ARマーカー上にオブジェクトを表示参考HP<br>
+https://nn-hokuson.hatenablog.com/entry/2018/08/28/192028#Vuforia%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%A7%E3%81%8D%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%99%E3%82%8B<br>
+
+Unity×Vuforia×Hololens2<br>
+https://docs.microsoft.com/ja-jp/windows/mixed-reality/vuforia-development-overview<br>
+Sample Project<br>
+https://assetstore.unity.com/packages/templates/packs/vuforia-hololens-1-2-sample-101553
+
 ### Microsoft Azure
 ### Nifcloud
 
