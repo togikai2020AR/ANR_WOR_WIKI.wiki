@@ -12,7 +12,8 @@ https://tortoisegit.org/<br>
 インストール後再起動すれば使えます。<br>
 
 ### とりあえず始めるための基本コマンド、用語
-
+Git & TortoiseGitを使う基本コマンド<br>
+https://qiita.com/yasushi00/items/74ebfa18545a27cf78d2<br>
 
 
 ### 参考HP
