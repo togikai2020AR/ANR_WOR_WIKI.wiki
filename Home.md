@@ -97,4 +97,7 @@ https://mbaas.nifcloud.com/doc/current/#/Unity<br>
 # 3. programing
 ## C#
 C#基本<br>
-https://csharp.sevendays-study.com/
+https://csharp.sevendays-study.com/<br>
+
+Unity×C#イベント関数<br>
+https://docs.unity3d.com/ja/2018.4/Manual/ExecutionOrder.html<br>
