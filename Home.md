@@ -63,7 +63,13 @@ https://docs.microsoft.com/ja-jp/windows/mixed-reality/mr-learning-base-02<br>
 https://www.photonengine.com/ja/photon<br>
 
 Unity×Photon（マルチプレイ）<br>
-https://doc.photonengine.com/en-us/pun/v2/demos-and-tutorials/pun-basics-tutorial/intro
+https://doc.photonengine.com/en-us/pun/v2/demos-and-tutorials/pun-basics-tutorial/intro<br>
+
+Photon仕組み参考<br>
+https://friends-hirata-soft.com/%e3%82%88%e3%81%8f%e3%82%8f%e3%81%8b%e3%82%8b%e3%80%80photon%e3%81%ae%e4%bb%95%e7%b5%84%e3%81%bf/<br>
+
+RPC参考<br>
+https://www.slideshare.net/GMOCloudJP/photon84<br>
 
 ### Vuforia
 機能：画像認識<br>
