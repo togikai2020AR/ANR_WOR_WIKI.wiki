@@ -52,6 +52,7 @@ https://docs.microsoft.com/ja-jp/windows/mixed-reality/mr-learning-base-01<br>
 
 Unity -> VisualStudio -> Holonens<br>
 Build & deploy 手順<br>
+https://docs.microsoft.com/ja-jp/windows/mixed-reality/mr-learning-base-02<br>
 
 ## Android
 
