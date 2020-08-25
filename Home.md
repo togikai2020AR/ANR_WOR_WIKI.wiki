@@ -58,12 +58,15 @@ Build & deploy 手順<br>
 ## CloudService
 
 ### Photon
+機能：オンラインマルチプレイ<br>
 https://www.photonengine.com/ja/photon<br>
 
 Unity×Photon（マルチプレイ）<br>
 https://doc.photonengine.com/en-us/pun/v2/demos-and-tutorials/pun-basics-tutorial/intro
 
 ### Vuforia
+機能：画像認識<br>
+
 developer portal<br>
 https://developer.vuforia.com/<br>
 
@@ -75,8 +78,15 @@ https://docs.microsoft.com/ja-jp/windows/mixed-reality/vuforia-development-overv
 Sample Project<br>
 https://assetstore.unity.com/packages/templates/packs/vuforia-hololens-1-2-sample-101553
 
-### Microsoft Azure
+### Microsoft Azure Spatial Anchors
+機能：空間認識、アンカー作成、空間認識データ蓄積<br>
+公式HPチュートリアル<br>
+https://docs.microsoft.com/ja-jp/windows/mixed-reality/mr-learning-asa-01
+
+
+
 ### Nifcloud
+機能：ゲームデータ蓄積、ランキング等<br>
 公式HP<br>
 https://mbaas.nifcloud.com/<br>
 
