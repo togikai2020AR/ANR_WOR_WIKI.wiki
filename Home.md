@@ -15,7 +15,6 @@ https://tortoisegit.org/<br>
 Git & TortoiseGitを使う基本コマンド<br>
 https://qiita.com/yasushi00/items/74ebfa18545a27cf78d2<br>
 
-
 ### 参考HP
 git,githubの用語一覧が有用<br>
 https://employment.en-japan.com/engineerhub/entry/2017/01/31/110000<br>
