@@ -60,6 +60,8 @@ https://docs.microsoft.com/ja-jp/windows/mixed-reality/mr-learning-base-02<br>
 ### Photon
 機能：オンラインマルチプレイ<br>
 https://www.photonengine.com/ja/photon<br>
+PUN2推奨バージョン2.17<br>
+2.22(2020/09/14時点最新)だとUWPでBuildできなかったため<br>
 
 Unity×Photon（マルチプレイ）<br>
 https://doc.photonengine.com/en-us/pun/v2/demos-and-tutorials/pun-basics-tutorial/intro<br>
