@@ -16,3 +16,6 @@ https://awesome-linus.com/2019/03/09/git-push-by-mistake/<br>
 
 #### merge時にコンフリクトした際の対処法<br>
 https://futureys.tokyo/lets-resolve-conflict-on-git/
+
+#### merge、Pullrequest手順<br>
+https://qiita.com/samurai_runner/items/7442521bce2d6ac9330b<br>
