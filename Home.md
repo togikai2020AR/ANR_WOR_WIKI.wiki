@@ -25,6 +25,9 @@ git reset --hard `ID` <br>
 git push origin +`branch name` <br>
 https://awesome-linus.com/2019/03/09/git-push-by-mistake/<br>
 
+#### merge時にコンフリクトした際の対処法<br>
+https://futureys.tokyo/lets-resolve-conflict-on-git/
+
 ### 参考HP
 git,githubの用語一覧が有用<br>
 https://employment.en-japan.com/engineerhub/entry/2017/01/31/110000<br>
